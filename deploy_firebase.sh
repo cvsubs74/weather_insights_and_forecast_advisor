@@ -27,7 +27,7 @@ fi
 echo "Creating production environment configuration..."
 cat > .env.production << EOF
 REACT_APP_API_URL=$BACKEND_URL
-REACT_APP_GOOGLE_MAPS_API_KEY=AIzaSyBNwyT3enuqpYe53KD8QLNW8c4Gjngckdw
+REACT_APP_GOOGLE_MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY
 EOF
 
 # Build the React app
